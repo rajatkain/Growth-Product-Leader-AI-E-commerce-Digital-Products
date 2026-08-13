@@ -4,172 +4,217 @@
 
 **Product & Growth Leader | AI Product Management | E-commerce | Digital Products**
 
-Welcome to my professional portfolio.
+12+ years of experience across **e-commerce, digital marketing, customer acquisition, growth strategy, and digital products**.
 
-I am a growth and product professional with **12+ years of experience** across e-commerce, digital marketing, customer acquisition, digital products, and business growth.
-
-My current focus is on applying **AI, product thinking, and growth strategy** to solve real-world business problems and build scalable digital experiences.
+My current focus is at the intersection of **AI, product management, growth, and customer experience** — using product thinking, experimentation, data, and emerging AI capabilities to solve real-world business problems.
 
 ---
 
-## 🎯 Career Focus
+## 🎯 What I Do
 
-I am particularly interested in opportunities across:
-
+- Product Strategy & Product Management
 - AI Product Management
-- Product Management
-- Product Strategy
-- Growth & Growth Product Management
-- E-commerce & Marketplace Growth
-- Digital Product Strategy
+- E-commerce Growth
+- Customer Acquisition & Retention
+- Product Discovery & User Research
+- Growth Strategy & Experimentation
+- Digital Product Development
 - AI-powered Business Solutions
-- Customer Experience & Lifecycle Growth
+- Customer Experience & Personalization
+- Data-driven Decision Making
 
 ---
 
-## 🤖 AI Product Management
+# 🤖 Featured Product Case Study
 
-I am actively exploring how emerging AI technologies can be applied to product development and business growth.
+## AI-Powered E-commerce Personalization & Shopping Assistant
 
-### Areas of Interest
+A product case study exploring how **Generative AI and Agentic AI** can improve:
+
+- Product discovery
+- Personalization
+- Customer experience
+- Conversion
+- Shopping decision-making
+- Customer engagement
+
+### 💡 Product Concept
+
+An AI-powered shopping assistant that understands a customer's:
+
+- Intent
+- Preferences
+- Budget
+- Context
+- Shopping goals
+
+and uses this information to provide personalized product recommendations and guide customers through the purchasing journey.
+
+Instead of requiring customers to manually search, filter, compare, and evaluate products, the experience enables customers to interact naturally through **conversational AI**.
+
+---
+
+# 📁 Product Portfolio
+
+### 📋 Product Requirements Document
+
+Detailed product requirements covering the problem, users, product vision, use cases, requirements, AI capabilities, and success criteria.
+
+➡️ [View PRD](./AI-Ecommerce-Personalization/PRD.md)
+
+---
+
+### 🗺️ Product Roadmap
+
+A structured roadmap covering the evolution of the AI-powered e-commerce personalization product from initial MVP through future product capabilities.
+
+➡️ [View Product Roadmap](./AI-Ecommerce-Personalization/Product-Roadmap.md)
+
+---
+
+### 👤 User Journey & Product Discovery
+
+Explores customer journeys, pain points, discovery opportunities, user needs, and how AI can improve the shopping experience.
+
+➡️ [View User Journey & Product Discovery](./AI-Ecommerce-Personalization/User-Journey-and-Product-Discovery.md)
+
+---
+
+### 📊 Metrics & Experimentation
+
+Defines product success metrics, growth metrics, experimentation frameworks, and KPIs used to evaluate product performance.
+
+➡️ [View Metrics & Experimentation](./AI-Ecommerce-Personalization/Metrics-and-Experimentation.md)
+
+---
+
+## 🧠 Product Thinking Framework
+
+My approach to building digital products combines:
+
+**Problem → Discovery → Strategy → Product → Experimentation → Measurement → Iteration**
+
+### 1. Problem Discovery
+
+Understand the customer problem before defining the solution.
+
+### 2. Customer & User Research
+
+Identify user needs, behaviors, pain points, motivations, and unmet needs.
+
+### 3. Product Strategy
+
+Translate customer problems and business objectives into a clear product strategy.
+
+### 4. Product Definition
+
+Define product requirements, user journeys, features, priorities, and success criteria.
+
+### 5. AI & Technology
+
+Evaluate where AI, automation, personalization, and agentic workflows can create meaningful value.
+
+### 6. Experimentation
+
+Validate assumptions through experimentation, A/B testing, and data-driven learning.
+
+### 7. Measurement
+
+Track product, customer, and business outcomes using meaningful KPIs.
+
+### 8. Continuous Improvement
+
+Use insights and customer feedback to continuously improve the product.
+
+---
+
+# 🤖 AI Product Management Focus
+
+I am particularly interested in how AI can transform traditional digital products into more intelligent experiences.
+
+Areas of interest include:
 
 - Generative AI
 - Agentic AI
-- AI Product Strategy
-- AI-powered workflows
-- AI automation
-- AI-assisted research
-- AI-driven customer experiences
-- AI applications in e-commerce
-- AI content and marketing systems
-
----
-
-## 📈 Growth & E-commerce
-
-My experience and projects focus on building sustainable digital growth through:
-
-- Customer acquisition
-- Conversion optimization
-- Customer retention
-- Revenue growth
-- Growth experimentation
-- SEO & content growth
-- E-commerce strategy
-- Marketplace growth
+- AI-powered personalization
+- Conversational commerce
+- AI shopping assistants
+- Recommendation systems
 - Customer journey optimization
-- Digital marketing
+- AI-driven product discovery
+- Workflow automation
+- AI experimentation
+- Human-AI interaction
 
 ---
 
-## 🧩 Product Management
+# 📈 Growth & Business Thinking
 
-### Product Discovery
-- Problem identification
-- User research
-- Customer personas
-- Jobs-to-be-Done
-- Competitive analysis
-- Market research
+My product approach combines product development with measurable business outcomes.
 
-### Product Strategy
-- Product vision
-- Product positioning
-- Product roadmaps
-- Prioritization
-- Go-to-market strategy
-- Product-market fit
-
-### Product Execution
-- PRDs
-- User stories
-- Feature specifications
-- Product experiments
-- Agile collaboration
-- Product analytics
-
----
-
-## 📊 Product & Growth Metrics
-
-I focus on connecting product initiatives with measurable business outcomes.
-
-Key metrics include:
+Key areas include:
 
 - Acquisition
 - Activation
-- Conversion Rate
-- Customer Retention
-- Customer Lifetime Value
+- Conversion
+- Retention
 - Revenue
-- Average Order Value
-- CAC
-- ROAS
+- Customer Lifetime Value
 - Engagement
-- Product Adoption
+- Product adoption
+- Experimentation
+- Personalization
+
+The objective is not simply to build features — it is to build products that create **measurable customer and business value**.
 
 ---
 
-## 🛠 Tools & Technologies
+# 🛠️ Skills & Capabilities
 
-### AI
-ChatGPT · Gemini · Generative AI Tools · AI Automation Tools
-
-### Analytics
-Google Analytics 4 · Google Search Console · Google Ads
-
-### Digital & E-commerce
-WordPress · Wix · E-commerce Platforms · SEO Tools
-
-### Collaboration & Product
-GitHub · Product Documentation · Agile Methodologies
+| Area | Focus |
+|---|---|
+| Product Management | Product Strategy, PRDs, Roadmaps, Prioritization |
+| AI Products | GenAI, Agentic AI, AI Assistants, Personalization |
+| Growth | Acquisition, Conversion, Retention, Experimentation |
+| E-commerce | Customer Journey, Product Discovery, Conversion |
+| Analytics | KPIs, Funnel Analysis, Product Metrics |
+| Customer Experience | Journey Mapping, Personalization, UX Thinking |
+| Strategy | Market Opportunities, Product-Market Fit, Business Impact |
 
 ---
 
-## 📂 Featured Projects
+# 🎯 Portfolio Objective
 
-This portfolio is continuously evolving.
+This portfolio demonstrates my approach to combining:
 
-### 🤖 AI Product Management Portfolio
-Practical AI product case studies covering discovery, strategy, product requirements, prioritization, roadmaps and metrics.
+**Product Management + Growth + AI + E-commerce + Customer Experience**
 
-### 📈 AI Growth Experiments
-Experiments exploring how AI can improve acquisition, content, conversion and customer engagement.
-
-### 🛒 E-commerce Growth Case Studies
-Practical frameworks and case studies covering customer acquisition, conversion, retention and revenue growth.
-
-### ⚙️ AI Automation Projects
-Experiments using AI to automate research, content, analysis and repetitive business workflows.
-
-### 🍴 TasteQube
-A digital food media and discovery platform exploring content, SEO, audience growth and digital monetization.
-
-### 🌐 MyCityUpdates
-A digital content platform focused on local information, audience development, content strategy and organic growth.
+to design scalable digital products and solve complex business problems.
 
 ---
 
-## 🧪 Current Learning & Exploration
+## 👋 About Me
 
-Currently deepening my knowledge in:
+I am a growth and product professional with **12+ years of experience** working across digital business, e-commerce, marketing, customer acquisition, and growth initiatives.
+
+I am currently deepening my focus on **AI Product Management and digital product strategy**, with an emphasis on building practical AI-powered products that solve real customer problems and deliver measurable business outcomes.
+
+---
+
+## 📬 Let's Connect
+
+I'm interested in opportunities across:
 
 - AI Product Management
-- Agentic AI
-- Generative AI
-- Product Strategy
+- Product Management
+- Growth Product Management
+- E-commerce Product
+- Digital Product Strategy
 - AI-powered Growth
-- Product Analytics
-- Digital Product Development
+- Customer Experience & Personalization
+
+**Open to conversations around product, growth, AI, and digital business.**
 
 ---
 
-## 📫 Connect
-
-**GitHub:** [@rajatkain](https://github.com/rajatkain)
-
-**LinkedIn:** https://www.linkedin.com/in/rajat-kain/
-
----
-
-⭐ This repository documents my ongoing work, experiments, learning and projects at the intersection of **AI, Product, Growth and E-commerce**.
+⭐ **Thanks for visiting my portfolio.**
